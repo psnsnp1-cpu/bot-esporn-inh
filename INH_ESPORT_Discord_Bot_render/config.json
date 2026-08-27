@@ -1,0 +1,73 @@
+{
+  "roles": {
+    "membre": "1539214628842905690",
+    "nonVerifie": "1539276467207274526",
+    "fondateur": "",
+    "support": ""
+  },
+  "channels": {
+    "logs": "",
+    "explicatif": "",
+    "reglement": "",
+    "ticketCategory": "",
+    "supportCategory": "",
+    "supportLogs": ""
+  },
+  "panel": {
+    "title": "Recrutement",
+    "description": "Clique sur le bouton ci-dessous pour ouvrir un salon privé avec les fondateurs et postuler !",
+    "imageUrl": "",
+    "color": "#5865F2",
+    "buttonLabel": "Postuler",
+    "buttonEmoji": "📋"
+  },
+  "supportPanel": {
+    "title": "Support",
+    "description": "Besoin d'aide ou d'une réponse à une question ? Clique sur le bouton ci-dessous pour ouvrir un ticket privé avec l'équipe support.",
+    "imageUrl": "",
+    "color": "#5865F2",
+    "buttonLabel": "Ouvrir un ticket",
+    "buttonEmoji": "🎫"
+  },
+  "reglement": {
+    "title": "Règlement",
+    "description": "Lis le règlement puis réagis avec ✅ sur ce message pour accéder au serveur.",
+    "imageUrl": "",
+    "color": "#5865F2",
+    "buttonLabel": "J'accepte",
+    "buttonEmoji": "✅",
+    "channelId": "",
+    "messageId": ""
+  },
+  "captchaPanel": {
+    "title": "🔐 Vérification anti-robot",
+    "description": "Clique sur le bouton ci-dessous, recopie le code affiché dans le formulaire, puis rends-toi dans le salon règlement pour valider ton accès.",
+    "imageUrl": "",
+    "color": "#5865F2",
+    "buttonLabel": "Se vérifier"
+  },
+  "captcha": {
+    "enabled": true
+  },
+  "verification": {
+    "enabled": false
+  },
+  "messages": {
+    "ticketWelcome": "Bienvenue {user} !\nUn fondateur va s'occuper de toi très prochainement. Explique ta candidature ici.",
+    "ticketDM": "Salut {user} ! 👋\nTon salon de recrutement a été créé sur **{guild}** : {channel}\nUn fondateur va bientôt te répondre.",
+    "ticketClosedDM": "Ton salon de recrutement sur **{guild}** a été fermé. Merci d'avoir postulé !",
+    "welcomeNewMember": "Bienvenue {user} sur le serveur ! Rends-toi dans {reglementChannel} : vérifie-toi (captcha) puis accepte le règlement pour débloquer le reste du serveur.",
+    "supportTicketWelcome": "Bienvenue {user} !\nUn membre du support va s'occuper de toi très prochainement. Explique ta demande ici.",
+    "supportTicketDM": "Salut {user} ! 👋\nTon ticket de support a été créé sur **{guild}** : {channel}\nUn membre du support va bientôt te répondre.",
+    "supportTicketClosedDM": "Ton ticket de support sur **{guild}** a été fermé. Merci de nous avoir contactés !"
+  },
+  "autoReact": {
+    "enabled": true,
+    "emoji": "✅",
+    "reactToOwners": true,
+    "reactToFounderRole": true,
+    "ownerIds": []
+  },
+  "closeButtonLabel": "Fermer le ticket",
+  "closeDelaySeconds": 5
+}
